@@ -18,16 +18,16 @@ https://www.linkedin.com/in/mohammad-muqtar-pasha-9870a5187
 **Planit — AI Student Planner**  
 https://muqtar5152.github.io/PlanIt-Case-Study/
 
-Planit is an AI-powered planner that generates adaptive schedules based on workload, priorities, and real-life constraints. I designed the end-to-end experience — from structuring the problem space to defining interaction flows where AI acts as a decision partner, not just an assistant.
+Planit is an AI-powered planner that generates adaptive schedules based on real-life constraints — not ideal routines. I designed the end-to-end system, focusing on how AI can help users make decisions instead of just organizing tasks.
 
-If I revisit it, I’d reduce output verbosity and focus more on decision clarity — fewer suggestions, stronger recommendations with visible trade-offs.
+If I revisit it, I’d make it more opinionated — fewer outputs, stronger recommendations, and clearer trade-offs so users can decide faster instead of thinking more.
 
 ---
 
 ## 5. Why you want to join Amber
 
-Amber sits in a space where users aren’t just browsing — they’re making high-stakes decisions about where to live in a new country. That’s a complex, emotional, and information-heavy problem.
+Amber sits at a point where a student is making one of their first real decisions in a new country — and that’s usually messy and overwhelming.
 
-I’m interested in designing systems that reduce that complexity — not by adding more filters, but by helping users arrive at clear decisions faster.
+I’m interested in reducing that moment from “too many options” to “this feels right.”
 
-The way you’re exploring AI, interaction patterns, and first-principles thinking aligns with how I already approach design, which is why this role stands out to me.
+What stands out is how you’re approaching this — not just as a listing platform, but as a system that can guide decisions using AI and better interaction patterns. That’s exactly the kind of problem I want to work on.
